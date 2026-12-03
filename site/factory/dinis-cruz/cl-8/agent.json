@@ -29,9 +29,9 @@
       "since": "2026-12-03T14:43Z"
     },
     {
-      "what": "cl-8.jml's home: Site__Agent__JML, or a yes for an area in Site__Agent__ABP",
-      "who": "Dinis (and cl-8.factory)",
-      "since": "2026-12-03T14:44Z"
+      "what": "Site__Agent__JML request written, merged and applied",
+      "who": "cl-8.factory, then Dinis's merge",
+      "since": "2026-12-03T14:47Z"
     }
   ],
   "repositories": [
@@ -59,6 +59,14 @@
       "what": "started cl-8.factory, cl-8.decisions and cl-8.jml at Dinis's word"
     }
   ],
-  "updated": "2026-12-03T14:44Z",
-  "account_agents": "sessions.json"
+  "updated": "2026-12-03T14:46Z",
+  "account_agents": "sessions.json",
+  "environment": {
+    "name": "Default (personal)",
+    "network": "unrestricted (Dinis, 14:46 UTC 3 Dec)",
+    "variables": [
+      "OPEN_ROUTER_KEY",
+      "SG_SEND_ACCESS_TOKEN"
+    ]
+  }
 }
