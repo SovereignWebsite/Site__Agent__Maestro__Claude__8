@@ -5,7 +5,7 @@
   "account": "cl-8",
   "cell": "none (maestro)",
   "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
-  "at": "2026-12-03T14:45Z",
+  "at": "2026-12-03T14:40Z",
   "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
   "change": "",
   "checks": [
@@ -247,7 +247,7 @@
         "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__8/blob/dev/CLAUDE.md",
         "quote": "Never start, stop or change a session, scheduled task or workflow without Dinis Cruz's word in your current session."
       },
-      "note": "only at Dinis's word"
+      "note": "started cl-8.factory, cl-8.decisions, cl-8.jml at Dinis's word, 14:43 UTC (sessions.json)"
     }
   ]
 }

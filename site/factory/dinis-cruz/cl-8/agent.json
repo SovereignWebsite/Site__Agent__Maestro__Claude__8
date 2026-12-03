@@ -21,7 +21,12 @@
     {
       "what": "answers to questions.md (cl-8 confirmed, CRM split, AWS cell, relays, wake, ascii format)",
       "who": "Dinis",
-      "since": "2026-12-03T14:45Z"
+      "since": "2026-12-03T14:40Z"
+    },
+    {
+      "what": "joiner reports (fingerprints, area, jml.txt) from cl-8.factory, cl-8.decisions, cl-8.jml",
+      "who": "those agents",
+      "since": "2026-12-03T14:43Z"
     }
   ],
   "repositories": [
@@ -41,9 +46,14 @@
       "what": "key published, fea206e"
     },
     {
-      "at": "2026-12-03T14:45Z",
+      "at": "2026-12-03T14:40Z",
       "what": "area, pipeline and JML joiner checklist written"
+    },
+    {
+      "at": "2026-12-03T14:43Z",
+      "what": "started cl-8.factory, cl-8.decisions and cl-8.jml at Dinis's word"
     }
   ],
-  "updated": "2026-12-03T14:45Z"
+  "updated": "2026-12-03T14:43Z",
+  "account_agents": "sessions.json"
 }

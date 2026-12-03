@@ -9,3 +9,7 @@ Dinis's tasks and ideas for this account. Priority is Dinis's to set.
 | 3 | Continue the CRM Agile Cell here | Dinis, same message | cl-8.maestro, with cl-4.maestro | waiting on Dinis (questions.md Q2) | |
 | 4 | Show the JML checklist as ascii art | Dinis, same message (cl-4's request not found) | cl-8.maestro | done for me (jml.txt) | |
 | 5 | Test the setup on a clean account; report what broke | Dinis, same message | cl-8.maestro | in progress (learnings.md) | |
+| 6 | A JML agent (owns joiner, mover, leaver for agents) | Dinis, this session, ~14:42 UTC 3 Dec | cl-8.jml | started 14:43 UTC | |
+| 7 | A factory agent on cl-8 | same message | cl-8.factory | started 14:43 UTC | |
+| 8 | A decisions agent on cl-8 | same message | cl-8.decisions | started 14:43 UTC | |
+| 9 | Home repository Site__Agent__JML | follows from 6 | cl-8.factory (IaC request) | requested by the factory agent, may need Dinis's word in its session | |
