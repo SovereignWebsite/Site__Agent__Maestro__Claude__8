@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:43Z",
+  "updated": "2026-12-03T14:47Z",
   "account": "cl-8",
   "sessions": [
     {
@@ -17,7 +17,7 @@
       "url": "https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff",
       "title": "cl-8.factory@dinis",
       "agent": "cl-8.factory@dinis",
-      "status": "started",
+      "status": "blocked: push refused; key sha256:cfaa6ea8d3f33f62 (signing) held locally",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",
@@ -32,7 +32,7 @@
       "url": "https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B",
       "title": "cl-8.decisions@dinis",
       "agent": "cl-8.decisions@dinis",
-      "status": "started",
+      "status": "blocked: attach and clone refused; Dinis attaching",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",
@@ -46,7 +46,7 @@
       "url": "https://claude.ai/code/session_015gaHddTnU9KgfprcGnoNLs",
       "title": "cl-8.jml@dinis",
       "agent": "cl-8.jml@dinis",
-      "status": "started",
+      "status": "held: waits on Site__Agent__JML",
       "started_by": "cl-8.maestro@dinis",
       "started_at": "2026-12-03T14:43Z",
       "model": "claude-opus-5-5",
