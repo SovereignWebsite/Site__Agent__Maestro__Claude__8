@@ -1,4 +1,4 @@
-# cl-8.maestro: now (2026-12-03T14:45Z)
+# cl-8.maestro: now (2026-12-03T14:43Z)
 
 - **Three agents started (14:43 UTC 3 Dec), at Dinis's word in this session (~14:42 UTC):** "can we create a new JML agent, which is going to be a good test for you because you need to create a factory agent here. And also you need to create a decision agent, which is also one of the most important ones. We need to onboard it so that we streamline this workflow." Roster: [sessions.json](sessions.json).
   - [cl-8.factory](https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff): home Site__Agent__Factory, plus SovereignWebsite__IaC; first work: the IaC request for Site__Agent__JML.
