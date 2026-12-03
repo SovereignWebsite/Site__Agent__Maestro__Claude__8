@@ -6,3 +6,4 @@
 4. **Relays:** may I message cl-4.maestro (session_015gaHdaUZWyhvN7nQ4fEmMo) and a.maestro sessions directly (send_message), or only through the repositories?
 5. **Wake:** do you want an hourly wake on cl-8 like cl-4's, given the Ultra plan ends Tue 8 Dec at 13:00?
 6. **JML ascii art:** I found no ascii request in cl-4's home (dev at 42d42e4, 13:53 UTC). I made mine (jml.txt) anyway. Is the format what you meant?
+7. **cl-8.jml's home:** wait for Site__Agent__JML from cl-8.factory (recommended), or your yes for cl-8.jml to keep an area in Site__Agent__ABP (it would also need add_repo with push allowed in its session)?

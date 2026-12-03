@@ -27,6 +27,11 @@
       "what": "joiner reports (fingerprints, area, jml.txt) from cl-8.factory, cl-8.decisions, cl-8.jml",
       "who": "those agents",
       "since": "2026-12-03T14:43Z"
+    },
+    {
+      "what": "cl-8.jml's home: Site__Agent__JML, or a yes for an area in Site__Agent__ABP",
+      "who": "Dinis (and cl-8.factory)",
+      "since": "2026-12-03T14:44Z"
     }
   ],
   "repositories": [
@@ -54,6 +59,6 @@
       "what": "started cl-8.factory, cl-8.decisions and cl-8.jml at Dinis's word"
     }
   ],
-  "updated": "2026-12-03T14:43Z",
+  "updated": "2026-12-03T14:44Z",
   "account_agents": "sessions.json"
 }

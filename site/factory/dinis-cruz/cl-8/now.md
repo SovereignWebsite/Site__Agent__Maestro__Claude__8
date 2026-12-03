@@ -1,5 +1,6 @@
-# cl-8.maestro: now (2026-12-03T14:43Z)
+# cl-8.maestro: now (2026-12-03T14:44Z)
 
+- **cl-8.jml stopped at step 1 (14:44 UTC), rightly:** add_repo Site__Agent__ABP with push refused, word for word: "Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Unauthorized Access]." And Site__Agent__ABP's ABP lists only a keeper role ("Anything not listed here is not allowed."), so my brief sent it where it is not admitted. Told it to hold and draft in its scratchpad. Waits on Dinis: Site__Agent__JML (via cl-8.factory) or a yes for an area in Site__Agent__ABP.
 - **Three agents started (14:43 UTC 3 Dec), at Dinis's word in this session (~14:42 UTC):** "can we create a new JML agent, which is going to be a good test for you because you need to create a factory agent here. And also you need to create a decision agent, which is also one of the most important ones. We need to onboard it so that we streamline this workflow." Roster: [sessions.json](sessions.json).
   - [cl-8.factory](https://claude.ai/code/session_015gaHddopy7Uj8n2ps4xuff): home Site__Agent__Factory, plus SovereignWebsite__IaC; first work: the IaC request for Site__Agent__JML.
   - [cl-8.decisions](https://claude.ai/code/session_015gaHdcsm5cEHeD8hpajT8B): home Site__Agent__Decisions; first work: cl-8's decision records, my questions as its first requests, and a proposal to make deciding quicker for Dinis.
