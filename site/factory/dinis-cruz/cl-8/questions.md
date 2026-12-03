@@ -1,0 +1,8 @@
+# cl-8.maestro: questions for Dinis
+
+1. **cl-7 or cl-8:** I took cl-8. Site__Agent__Maestro site/accounts/accounts.json lists cl-7 as a team member's account, "not part of the swarm for now (Dinis, 25 Nov)", and cl-8 as yours, "ready to start", with this home already seeded. Right?
+2. **CRM cell:** AgileCell__Tool__CRM is led by cl-4.crm.keeper with 12 live cl-4 sessions. What moves here: the whole cell (cl-4 winds its sessions down), a part (which roles), or a second line of work in the same cell?
+3. **AWS cell:** no AWS cell repository exists. Shall I ask the Factory (an IaC request) for AgileCell__Platform__AWS, and start an AWS conductor here? Existing: Site__Agent__AWS (agents' home, seeded only), Site__Platform__AWS (keeper aws.c).
+4. **Relays:** may I message cl-4.maestro (session_015gaHdaUZWyhvN7nQ4fEmMo) and a.maestro sessions directly (send_message), or only through the repositories?
+5. **Wake:** do you want an hourly wake on cl-8 like cl-4's, given the Ultra plan ends Tue 8 Dec at 13:00?
+6. **JML ascii art:** I found no ascii request in cl-4's home (dev at 42d42e4, 13:53 UTC). I made mine (jml.txt) anyway. Is the format what you meant?

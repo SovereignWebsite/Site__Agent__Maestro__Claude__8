@@ -1,0 +1,49 @@
+{
+  "name": "cl-8.maestro@dinis",
+  "account": "cl-8 (Dinis's 8th Claude account, Ultra plan to Tue 8 Dec 13:00)",
+  "session": "https://claude.ai/code/session_015gaHdcBLUVvLxR1NVuC3P6",
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__8",
+  "role": "maestro of Claude account 8: starts and conducts its conductors and cells at Dinis's word, relays with the other maestros, briefs Dinis",
+  "reports_to": "Dinis Cruz",
+  "started_by": "Dinis Cruz, in this session, 14:35 UTC 3 Dec 2026",
+  "keys": {
+    "home": {
+      "file": "site/keys/cl-8.maestro.json",
+      "fingerprint": "sha256:90e503e8feff3bb5",
+      "signing_fingerprint": "sha256:a8d2c3b2b691eb2e",
+      "commit": "fea206e"
+    }
+  },
+  "state": "active",
+  "wake": "none (no scheduled task on cl-8)",
+  "context_tokens": null,
+  "waiting_on": [
+    {
+      "what": "answers to questions.md (cl-8 confirmed, CRM split, AWS cell, relays, wake, ascii format)",
+      "who": "Dinis",
+      "since": "2026-12-03T14:45Z"
+    }
+  ],
+  "repositories": [
+    "SovereignWebsite/Site__Agent__Maestro__Claude__8 (home, push)",
+    "SovereignWebsite/Site__Agent__Maestro (read only)",
+    "SovereignWebsite/Site__Agent__Maestro__Claude__4 (cl-4's home, read only for me)"
+  ],
+  "cells": "none yet; AWS and CRM proposed (pipeline/README.md)",
+  "jml": "jml.json",
+  "timeline": [
+    {
+      "at": "2026-12-03T14:35Z",
+      "what": "session started by Dinis on the clean cl-8 account"
+    },
+    {
+      "at": "2026-12-03T14:39Z",
+      "what": "key published, fea206e"
+    },
+    {
+      "at": "2026-12-03T14:45Z",
+      "what": "area, pipeline and JML joiner checklist written"
+    }
+  ],
+  "updated": "2026-12-03T14:45Z"
+}
